@@ -1,0 +1,91 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000; /* initial LAMP off = black */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+    transition: background-color 0.5s;
+}
+
+/* Power Button */
+.power-container {
+    margin-bottom: 20px;
+}
+
+#powerBtn {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #40739e;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#powerBtn:hover {
+    background-color: #2f3640;
+}
+
+/* Login Card */
+.login-card {
+    background-color: #ffffff;
+    width: 320px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #dcdde1;
+    text-align: center;
+    opacity: 0;          /* hidden initially */
+    transform: scale(0.9); /* small zoom out */
+    transition: opacity 0.5s, transform 0.5s;
+    pointer-events: none; /* disable interaction */
+}
+
+/* Show login card when power is ON */
+.login-card.active {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+/* Header */
+h2 {
+    color: #2f3640;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    width: 95%;
+    padding: 12px;
+    background-color: #40739e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f3640;
+}
+
+/* Message */
+.message {
+    margin-top: 15px;
+    font-size: 14px;
+}
